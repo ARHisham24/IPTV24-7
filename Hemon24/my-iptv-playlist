@@ -90,8 +90,9 @@ https://tvsen3.aynaott.com/Sports1/mono.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b13fa2de09feece6c415c454d5b44f89:efebca9091f605782b453527208599b2
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/r85fdkkbkh/out/v1/7292668717dd48b3ac6b5520d0cb5600/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=b2d98b78521fa2008e1eb0422a441346:6b216e3bf0481768548f07e2001597e4
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5wwmuntwpm/out/v1/77786834afad483ba874096a25189d6c/cenc.mpd
+
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow Sports FHD (DRM)" tvg-logo="https://i.ibb.co.com/8nm0gMC1/images.jpg" group-title="Sports | Live Cricket",Willow Sports FHD (DRM)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -101,11 +102,9 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/r85fdkkb
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow Cricbuzz (Server 1)" tvg-logo="https://i.ibb.co.com/27F7kMM5/images-1.jpg" group-title="Sports | Live Cricket",Willow Cricbuzz (Server 1)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=02d20c0add3f8dc8abdd08377a79396b:e363556baa45d1c898613bf498cee805
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1/0d8b57fc7359403694bb1c2d547c8e33/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow Cricbuzz (Server 2)" tvg-logo="https://i.ibb.co.com/27F7kMM5/images-1.jpg" group-title="Sports | Live Cricket",Willow Cricbuzz (Server 2)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
