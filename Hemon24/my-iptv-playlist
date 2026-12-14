@@ -717,6 +717,9 @@ https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_35
 #EXTINF:-1 tvg-id="" tvg-name="CNA News" tvg-logo="https://i.postimg.cc/vH3MKVPY/CNN.jpg" group-title="News | International",CNA News
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="CNA News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c6/NDTV_247.svg" group-title="News | International",NDTV 24x7 
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/ndtv24x7master.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="CNBC TV" tvg-logo="https://i.ibb.co/Tv1pgrG/download-4.png" group-title="News | International",CNBC TV
 https://tvsen6.aynaott.com/cnbc/index.m3u8
 
