@@ -28,7 +28,7 @@ https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 https://iptvlive.ahmed-bd-org.workers.dev/ten-cricket-1/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="T Sports HD (Server 1)" tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Sports | Live Cricket",T Sports HD (Server 1)
-http://103.209.196.22:84/feed1001/index.m3u8
+http://103.16.24.4:8083/19.m3u8?token=ADNAN-bkp
 
 #EXTINF:-1 tvg-id="" tvg-name="T Sports HD (Server 2)" tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Sports | Live Cricket",T Sports HD (Server 2)
 https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
@@ -648,6 +648,11 @@ https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 # ======================================== NEWS & TV | BANGLADESH ====================
+
+#EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo=" " group-title="News & TV | Bangladesh",  সৌদি মক্কা লাইভ টিভি (Mecca Live 🔴)
+http://m.live.net.sa:1935/live/quran/chunklist_w272686369.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo=" " group-title="News & TV | Bangladesh", সৌদি মদিনা লাইভ টিভি (Madina Live 🔴)
+http://m.live.net.sa:1935/live/sunnah/chunklist_w1968803092.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo="https://i.ibb.co.com/TMxTpz2q/images.png" group-title="News & TV | Bangladesh",BTV HD
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
