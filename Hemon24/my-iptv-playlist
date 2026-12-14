@@ -682,11 +682,10 @@ https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF
 #EXTINF:-1 tvg-id="" tvg-name="Star News BD" tvg-logo="https://i.ibb.co.com/kr61rgp/images.jpg" group-title="News & TV | Bangladesh",Star News BD
 https://drk6xq0vhn.gpcdn.net/hls/star_news_hd.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Star News BD" tvg-logo="https://i.ibb.co.com/kr61rgp/images.jpg" group-title="News & TV | Bangladesh", Star News
+#EXTINF:-1 group-title="News & TV | Bangladesh" tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/4/45/Star_News_Bangladesh.png",Star News
 #EXTVLCOPT:http-referrer=https://www.jagobd.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8?
-wmsAuthSign=|Referer=https://www.jagobd.com/
+https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8?wmsAuthSign=|Referer=https://www.jagobd.com/
 
 #EXTINF:-1 tvg-id="" tvg-name="Islam Channel Bangla" tvg-logo="https://i.ibb.co.com/JRqRV8GW/islam-channel001.jpg" group-title="News & TV | Bangladesh",Islam Channel Bangla
 https://live-islamtv-bangla.simplestreamcdn.com/out/v1/islamchannel/islamtv-bangla/hls-ts/index.m3u8
