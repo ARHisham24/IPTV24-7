@@ -661,13 +661,13 @@ https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 https://toffee.sm-monirul-islam-rs.workers.dev/somoy_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Ekattor TV" tvg-logo="https://i.ibb.co.com/LDqWqzYS/images.png" group-title="News & TV | Bangladesh",Ekattor TV
-https://playztv-apps.pages.dev/ekattor-tv/index.m3u8
+https://tvsen6.aynaott.com/EWDrV5Qskaeryhajhjhjh/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Jamuna TV" tvg-logo="https://i.ibb.co.com/MyNqZdHt/images-1.png" group-title="News & TV | Bangladesh",Jamuna TV
-https://playztv-apps.pages.dev/jamuna-tv/index.m3u8
+https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Channel 24 (Server 1)" tvg-logo="https://i.postimg.cc/wv9FKrhQ/Channel-24.jpg" group-title="News & TV | Bangladesh",Channel 24 (Server 1)
-https://bdix.sm-iptv.xyz/@sm_iptv_bd/channel_24_hd/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Channel 24 (Server 2)" tvg-logo="https://i.postimg.cc/wv9FKrhQ/Channel-24.jpg" group-title="News & TV | Bangladesh",Channel 24 (Server 2)
 https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
@@ -680,12 +680,6 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 
 #EXTINF:-1 tvg-id="" tvg-name="Star News BD" tvg-logo="https://i.ibb.co.com/kr61rgp/images.jpg" group-title="News & TV | Bangladesh",Star News BD
 https://drk6xq0vhn.gpcdn.net/hls/star_news_hd.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Nagorik TV" tvg-logo="" group-title="News & TV | Bangladesh",Nagorik TV
-https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Duronto TV" tvg-logo="https://i.ibb.co.com/LzPgY6CR/Channel-1-Bangladesh-Logo-svg.png" group-title="News & TV | Bangladesh",Duronto TV
-https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Islam Channel Bangla" tvg-logo="https://i.ibb.co.com/JRqRV8GW/islam-channel001.jpg" group-title="News & TV | Bangladesh",Islam Channel Bangla
 https://live-islamtv-bangla.simplestreamcdn.com/out/v1/islamchannel/islamtv-bangla/hls-ts/index.m3u8
