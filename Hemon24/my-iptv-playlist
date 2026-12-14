@@ -36,9 +36,6 @@ https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="T Sports HD (Server 3)" tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Sports | Live Cricket",T Sports HD (Server 3)
 http://103.16.24.4:8083/19.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Star Sports 2 HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sports 2 HD
-https://tvsen7.aynaott.com/ssport2hd/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 1)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 1)
 http://103.16.24.4:8083/4.m3u8
 
@@ -688,7 +685,8 @@ https://drk6xq0vhn.gpcdn.net/hls/star_news_hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Star News BD" tvg-logo="https://i.ibb.co.com/kr61rgp/images.jpg" group-title="News & TV | Bangladesh", Star News
 #EXTVLCOPT:http-referrer=https://www.jagobd.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8?wmsAuthSign=|Referer=https://www.jagobd.com/
+https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8?
+wmsAuthSign=|Referer=https://www.jagobd.com/
 
 #EXTINF:-1 tvg-id="" tvg-name="Islam Channel Bangla" tvg-logo="https://i.ibb.co.com/JRqRV8GW/islam-channel001.jpg" group-title="News & TV | Bangladesh",Islam Channel Bangla
 https://live-islamtv-bangla.simplestreamcdn.com/out/v1/islamchannel/islamtv-bangla/hls-ts/index.m3u8
