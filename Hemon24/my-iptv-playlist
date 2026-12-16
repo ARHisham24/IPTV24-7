@@ -45,8 +45,12 @@ http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
 #EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 3)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 3)
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 4)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",Star Sports 1 HD SM
+#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 4)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sports 1 HD SM
 http://s1.sm-monirul.top/%40sm_iptv_bd/stream.php?id=STAR.SPORTS.1.HD&sm=.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 4)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sports 1 HD SM
+https://redforce-api.shamim-iptv.workers.dev/play/2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 4)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sports 2 HD SM
+https://redforce-api.shamim-iptv.workers.dev/play/3.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="A Sports (Server 1)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",A Sports (Server 1)
 https://tvsen7.aynaott.com/asports-bkp/index.m3u8
@@ -78,7 +82,7 @@ https://ottlive.dishhome.com.np/protected/jATOzZkB0RDJ74Ryniuo/dash/manifest.mpd
 https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow 1" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow 1
-https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
+https://tvsen7.aynaott.com/sdnrbyyyysdf/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow 2" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow 2
 https://tvsen3.aynaott.com/Sports1/mono.m3u8
@@ -115,19 +119,22 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1
 #KODIPROP:inputstream.adaptive.license_key=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Live Cricket",  Tapmad HD Ind Vs Sri Lanka 
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",SandBrix HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/Vi4nR5skHgvqsptZ759070959985.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket", Tapmad HD Ind Vs Sri Lanka 
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",Tapmad - South Africa vs Bangladesh
+#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",Tapmad 
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Tapmad - Big Bash" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",Tapmad - Big Bash
+#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket", Tapmad - Big Bash
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Tapmad - Australia vs New Zealand" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",Tapmad - Australia vs New Zealand
+#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",Tapmad 
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Tapmad Live" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",Tapmad Live
+#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket", Tapmad Live
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Starzplay Cricket FHD" tvg-logo="https://i.ibb.co.com/4Z1RSwPq/images.jpg" group-title="Sports | Live Cricket",Starzplay Cricket FHD
@@ -162,8 +169,7 @@ https://ott-edge-mtdc.nettv.com.np/npl/live_match3/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd
 
-#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",SandBrix HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/Vi4nR5skHgvqsptZ759070959985.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Siyatha TV" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Siyatha TV
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 
