@@ -12,8 +12,8 @@
 #EXTM3U
 
 # ==================== SPORTS | LIVE CRICKET ====================
-
-
+#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",AUS vs NZ - TAPMAD FHD
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://i.imgur.com/hWo7Ba4.png" group-title="Sports | Live Cricket",Sony Sports Ten 1 HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 
@@ -91,8 +91,8 @@ https://tvsen3.aynaott.com/Sports1/mono.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow FHD (DRM)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow FHD (DRM)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow Sports FHD (DRM)" tvg-logo="https://i.ibb.co.com/8nm0gMC1/images.jpg" group-title="Sports | Live Cricket",Willow Sports FHD (DRM)
 #KODIPROP:inputstream=inputstream.adaptive
