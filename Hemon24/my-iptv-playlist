@@ -47,20 +47,7 @@ http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
 #EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 3)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 3)
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 4)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sports 1 HD SM
-http://s1.sm-monirul.top/%40sm_iptv_bd/stream.php?id=STAR.SPORTS.1.HD&sm=.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 4)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sports 1 HD SM
-https://redforce-api.shamim-iptv.workers.dev/play/2.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 4)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sports 2 HD SM
-https://redforce-api.shamim-iptv.workers.dev/play/3.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="A Sports (Server 1)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",A Sports (Server 1)
-https://tvsen7.aynaott.com/asports-bkp/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="A Sports (Server 2)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",A Sports (Server 2)
-https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="A Sports (Server 3)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",A Sports (Server 3)
+#EXTINF:-1 tvg-id="" tvg-name="A Sports (Server 3)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",A Sports 
 https://live.msnetworks.net/a-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Ten Sports (Server 1)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Ten Sports (Server 1)
