@@ -149,7 +149,12 @@ https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/in
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
-#EXTINF:-1 tvg-id="" tvg-name="FanCode SD (Server 2)" tvg-logo="https://i.ibb.co.com/N640mX0k/unnamed.png" group-title="Sports | Live Cricket",FanCode SD (Server 2)
+#EXTINF:-1 tvg-id="" tvg-name="FanCode FHD (Server 1)" tvg-logo="https://i.ibb.co.com/N640mX0k/unnamed.png" group-title="Sports | Live Cricket",FanCode FHD (Server 2)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="FanCode SD (Server 2)" tvg-logo="https://i.ibb.co.com/N640mX0k/unnamed.png" group-title="Sports | Live Cricket",FanCode SD (Server 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
