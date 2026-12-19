@@ -649,6 +649,10 @@ https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Live Event Channel 18" tvg-logo="https://i.ibb.co.com/s9kXW4nw/images.png" group-title="Sports | Football & Live Events",Live Event Channel 18
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tapmad Football" tvg-logo="" group-title="Sports | Football & Live Events",TYC Sports
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=tyc_sports&sm=.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tapmad Football" tvg-logo="" group-title="Sports | Football & Live Events",Telemundo Deportes
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=telemundo_deportes&sm=.m3u8
 
 # ======================================== NEWS & TV | BANGLADESH ====================
 
