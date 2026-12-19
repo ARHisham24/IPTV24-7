@@ -75,13 +75,13 @@ https://tvsen3.aynaott.com/Sports1/mono.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow FHD (DRM)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow FHD (DRM)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow FHD (DRM)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow FHD (DRM)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow FHD (DRM)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow FHD (DRM)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
