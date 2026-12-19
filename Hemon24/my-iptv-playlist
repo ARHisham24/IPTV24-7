@@ -119,7 +119,8 @@ https://amssandbrix.sandbrix.live/sandbrix/streams/Vi4nR5skHgvqsptZ759070959985.
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket", Tapmad HD Ind Vs Sri Lanka 
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+https://seriealeague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",Tapmad 
 https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
