@@ -46,6 +46,8 @@ http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
 
 #EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 3)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 3)
 https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 3)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 4)
+https://flussonic.defineatoz.com/PTV/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="A Sports (Server 3)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",A Sports 
 https://live.msnetworks.net/a-sports/master.m3u8
