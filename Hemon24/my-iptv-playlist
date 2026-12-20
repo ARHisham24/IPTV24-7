@@ -486,6 +486,12 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
 
+#EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 1)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 1.2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
+
 
 #EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 2)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 2)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
