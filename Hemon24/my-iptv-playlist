@@ -322,6 +322,17 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/
 #KODIPROP:inputstream.adaptive.license_key=eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd
 
+#EXTINF:-1 tvg-id="" tvg-name="Sky Sport Bundesliga 5 FHD" tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Sports | Football & Live Events",Sky Sport Bundesliga 6 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4009rq8keo/out/v1/d8649e65c27f491eb479eb5f8040bdc2/cenc.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="Sky Sport Bundesliga 5 FHD" tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Sports | Football & Live Events",Sky Sport Bundesliga 7 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0f50911ca94963e80ce59a189d4b90aa:436e241be2a8fe317e45cc7a9a3115ab
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/prz0rkrufh/out/v1/3e1744230e064833b44a1dec9d1ba268/cenc.mpd
+
+
 #EXTINF:-1 tvg-id="" tvg-name="Sky Sport Top Event FHD (Server 1)" tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Sports | Football & Live Events",Sky Sport Top Event FHD (Server 1)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
@@ -466,28 +477,28 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 
 #EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 2)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 2)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9948014a9945a9c57d97e0b421fb1b16:ee4f6c89be91ea53a1bb00a7593d5fe3
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/was60g8xja/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 2)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6696a128b4b3042500b44ef06878149f:14440d2d1b47de0759d77dd0f3ea0823
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0b2eu1zgiw/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 3)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 3)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 4)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 4)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fe2c5f277f82fd7e1d709d967cff0e31:f51c6f367fb2233863051c57417b0e28
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a40z9xbod2/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 5)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 5)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2296ea457bb33a8a3695079864b1a01d:fd44fea7fe8801d09cf516ea650feedf
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=11816620a8ad84c3d9433102a12e8fd7:b74ea69c1a14d5117c55c1d2a6b605ca
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aj5mtq9qix/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 6)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 6)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -495,6 +506,21 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mpx6sdjzgd/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dc69b6159a0f9f0a4e03b3ff91cbacd5:d0dcbcd7723bc40df0bf34c9c092d51f
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3b7qwiqzk3/out/v1/9f14895badca43e6a716db021dcd0c31/cenc.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 6)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 7)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11816620a8ad84c3d9433102a12e8fd7:b74ea69c1a14d5117c55c1d2a6b605ca
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aj5mtq9qix/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 6)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 8)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c97859fbdcb9a57c328157390bebfc34:8275bef0d478421c6aa940134b74be37
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dcvgn4vto/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 6)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 9)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c97859fbdcb9a57c328157390bebfc34:8275bef0d478421c6aa940134b74be37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dcvgn4vto/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="TSN 1 Sports CA" tvg-logo="https://i.ibb.co.com/qYrPSRfp/images-2.jpg" group-title="Sports | Football & Live Events",TSN 1 Sports CA
 #KODIPROP:inputstream.adaptive.license_type=clearkey
