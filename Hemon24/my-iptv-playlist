@@ -717,6 +717,9 @@ http://m.live.net.sa:1935/live/quran/chunklist_w272686369.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo=" " group-title="News & TV | Bangladesh", সৌদি মদিনা লাইভ টিভি (Madina Live 🔴)
 http://m.live.net.sa:1935/live/sunnah/chunklist_w1968803092.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo=" " group-title="News & TV | Bangladesh",Gaan Bangla HD
+https://server.gaanbangladark.workers.dev/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo="https://i.ibb.co.com/TMxTpz2q/images.png" group-title="News & TV | Bangladesh",BTV HD
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
