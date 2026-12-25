@@ -209,6 +209,11 @@ http://27.124.71.27/beIN_Sports_1/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="beIN Sports 2" tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Sports | Football & Live Events",beIN Sports 2
 http://27.124.71.27/beIN_Sports_2/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="beIN Sports 2" tvg-logo="https://i.ibb.co.com/jPQG415m/download.png" group-title="Sports | Football & Live Events",beIN Sports 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?
+
 #EXTINF:-1 tvg-id="bein1uk" tvg-name="beIN Sports 1 AU FHD" tvg-logo="https://shorter.me/sYn-B" group-title="Sports | Football & Live Events",beIN Sports 1 AU FHD
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
