@@ -12,6 +12,10 @@
 #EXTM3U
 
 # ==================== SPORTS | LIVE CRICKET ====================
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", D3 T20 BD
+http://s1.sm-monirul.top/@sm_iptv_bd/h2so4.php?id=iscreen&sm=.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Fox 501 HD
+https://sxcce.dpdns.org/live/89860.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",AUS vs NZ - TAPMAD FHD
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://i.imgur.com/hWo7Ba4.png" group-title="Sports | Live Cricket",Sony Sports Ten 1 HD
