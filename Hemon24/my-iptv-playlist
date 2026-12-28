@@ -13,7 +13,7 @@
 
 # ==================== SPORTS | LIVE CRICKET ====================
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", D3 T20 BD
-http://s1.sm-monirul.top/@sm_iptv_bd/h2so4.php?id=iscreen&sm=.m3u8
+https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Fox 501 HD
 https://sxcce.dpdns.org/live/89860.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",AUS vs NZ - TAPMAD FHD
@@ -740,14 +740,20 @@ https://server.gaanbangladark.workers.dev/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo="https://i.ibb.co.com/TMxTpz2q/images.png" group-title="News & TV | Bangladesh",BTV HD
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Somoy TV" tvg-logo="https://i.ibb.co.com/fYYrxKHh/svg.png" group-title="News & TV | Bangladesh",Somoy TV
-https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts
+#EXTINF:-1 tvg-id="" tvg-name="Somoy TV" tvg-logo="https://i.ibb.co.com/fYYrxKHh/svg.png" group-title="News & TV | Bangladesh",Somoy TV (Server 1)
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts 
+#EXTINF:-1 tvg-id="" tvg-name="Somoy TV" tvg-logo="https://i.ibb.co.com/fYYrxKHh/svg.png" group-title="News & TV | Bangladesh",Somoy TV (Server 2)
+https://tvsen6.aynaott.com/4XcqdofghBNGSfbf/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Ekattor TV" tvg-logo="https://i.ibb.co.com/LDqWqzYS/images.png" group-title="News & TV | Bangladesh",Ekattor TV
+#EXTINF:-1 tvg-id="" tvg-name="Ekattor TV" tvg-logo="https://i.ibb.co.com/LDqWqzYS/images.png" group-title="News & TV | Bangladesh",Ekattor TV (Server 1)
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/428.ts
+#EXTINF:-1 tvg-id="" tvg-name="Ekattor TV" tvg-logo="https://i.ibb.co.com/LDqWqzYS/images.png" group-title="News & TV | Bangladesh",Ekattor TV (Server 2)
+https://tvsen6.aynaott.com/EWDrV5QskaARBN/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Jamuna TV" tvg-logo="https://i.ibb.co.com/MyNqZdHt/images-1.png" group-title="News & TV | Bangladesh",Jamuna TV
+#EXTINF:-1 tvg-id="" tvg-name="Jamuna TV" tvg-logo="https://i.ibb.co.com/MyNqZdHt/images-1.png" group-title="News & TV | Bangladesh",Jamuna TV (Server 1)
 https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jamuna TV" tvg-logo="https://i.ibb.co.com/MyNqZdHt/images-1.png" group-title="News & TV | Bangladesh",Jamuna TV (Server 2)
+https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Channel 24 (Server 1)" tvg-logo="https://i.postimg.cc/wv9FKrhQ/Channel-24.jpg" group-title="News & TV | Bangladesh",Channel 24 (Server 1)
 https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
