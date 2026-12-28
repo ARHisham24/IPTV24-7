@@ -786,6 +786,9 @@ https://live-islamtv-bangla.simplestreamcdn.com/out/v1/islamchannel/islamtv-bang
 #EXTINF:-1 tvg-id="" tvg-name="TV9 Bangla" tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="News & TV | Bangladesh",TV9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="TV9 Bangla" tvg-logo="https://i.ibb.co.com/gMHdWpwk/news-international-logo.png" group-title="News & TV | Bangladesh", Zee 24 Ghanta
+https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="ARY Digital HD" tvg-logo="https://i.ibb.co.com/5WxhbHbD/images.jpg" group-title="News & TV | Bangladesh",ARY Digital HD
 https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 
