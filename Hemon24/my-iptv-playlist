@@ -787,6 +787,16 @@ https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 
 # ==================== NEWS | INTERNATIONAL ====================
+#EXTINF:-1 tvg-id="" tvg-name="Iran International (EN)" tvg-logo="" group-title="News | International", Global News
+https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Iran International (EN)" tvg-logo="" group-title="News | International", Wion News
+https://amg01412-xiaomiasia-zeewion-xiaomi-nkzot.amagi.tv/playlist/amg01412-xiaomiasia-zeewion-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Iran International (EN)" tvg-logo="" group-title="News | International", Euro News
+https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Iran International (EN)" tvg-logo="" group-title="News | International", DW News HD
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream03/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Iran International (EN)" tvg-logo="" group-title="News | International",France 24 HD
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="BBC World News" tvg-logo="https://i.ibb.co.com/dntNQ9j/images.png" group-title="News | International",BBC World News
 #KODIPROP:inputstream.adaptive.license_type=clearkey
