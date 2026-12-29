@@ -14,6 +14,8 @@
 # ==================== SPORTS | LIVE CRICKET ====================
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", D3 T20 BD
 https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", D3 T20 BD
+http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Fox 501 HD
 https://sxcce.dpdns.org/live/89860.m3u8
 #EXTINF:-1 tvg-name="Sky Sports Cricket" tvg-logo="https://i.postimg.cc/4NyDyTLY/Gemini-Generated-Image-ywt7duywt7duywt7.jpg" group-title="Sports | Live Cricket",Sky Sports Cricket
