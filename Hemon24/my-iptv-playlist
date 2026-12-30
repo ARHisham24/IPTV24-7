@@ -24,6 +24,10 @@ https://sxcce.dpdns.org/live/89860.m3u8
 https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sport 1 HD
 https://media.amarnet.net/Star_Sports_1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sport 1 HD
+http://s3.sm-monirul.top/@sm_iptv_bd/STAR.SPORTS.1.HD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sport 1 HD
+https://media.amarnet.net/Star_Sports_1/tracks-v1a1/mono.m3u8#HK_LIVE_TV_PRO
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sport 2 HD
 https://media.amarnet.net/Star_Sports_2_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Sky Sports Cricket" tvg-logo="https://i.postimg.cc/4NyDyTLY/Gemini-Generated-Image-ywt7duywt7duywt7.jpg" group-title="Sports | Live Cricket",Sky Sports Cricket
@@ -752,9 +756,8 @@ http://m.live.net.sa:1935/live/quran/chunklist_w272686369.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo=" " group-title="News & TV | Bangladesh", সৌদি মদিনা লাইভ টিভি (Madina Live 🔴)
 http://m.live.net.sa:1935/live/sunnah/chunklist_w1968803092.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo=" " group-title="News & TV | Bangladesh",Gaan Bangla HD
-https://server.gaanbangladark.workers.dev/index.m3u8
-
+#EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo="https://i.ibb.co.com/TMxTpz2q/images.png" group-title="News & TV | Bangladesh",BTV HD
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BTV HD" tvg-logo="https://i.ibb.co.com/TMxTpz2q/images.png" group-title="News & TV | Bangladesh",BTV HD
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
