@@ -20,6 +20,12 @@ https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/index.m3u8
 http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Fox 501 HD
 https://sxcce.dpdns.org/live/89860.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow HD
+https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sport 1 HD
+https://media.amarnet.net/Star_Sports_1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sport 2 HD
+https://media.amarnet.net/Star_Sports_2_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Sky Sports Cricket" tvg-logo="https://i.postimg.cc/4NyDyTLY/Gemini-Generated-Image-ywt7duywt7duywt7.jpg" group-title="Sports | Live Cricket",Sky Sports Cricket
 #EXTVLCOPT:http-referrer=Mozila
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
@@ -181,8 +187,12 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 
 # ================================================================ SPORTS | FOOTBALL & LIVE EVENTS ============================================================
+#EXTINF:-1 tvg-id="" tvg-name="TNT 1 BR" tvg-logo="https://i.ibb.co.com/7J4VRYTr/download.png" group-title="Sports | Football & Live Events",DAZN
+https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TNT Sports 1 UK FHD" tvg-logo="https://i.ibb.co.com/G4Kv14Wc/TNT-Sports.png" group-title="Sports | Football & Live Events", Live Match
 https://live05.wecile.app/live/59444581.m3u8
+
+
 #EXTINF:-1 tvg-id="" tvg-name="TNT Sports 1 UK FHD" tvg-logo="https://i.ibb.co.com/G4Kv14Wc/TNT-Sports.png" group-title="Sports | Football & Live Events",TNT Sports 1 UK FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
