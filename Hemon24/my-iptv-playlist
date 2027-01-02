@@ -59,25 +59,8 @@ https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ten Cricket (Alt)" tvg-logo="https://i.ibb.co.com/W4S1BYtq/Ten-Cricket.png" group-title="Sports | Live Cricket",Ten Cricket (Alt)
 https://iptvlive.ahmed-bd-org.workers.dev/ten-cricket-1/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="T Sports HD (Server 1)" tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Sports | Live Cricket",T Sports HD (Server 1)
-http://103.16.24.4:8083/19.m3u8?token=ADNAN-bkp
-
-#EXTINF:-1 tvg-id="" tvg-name="T Sports HD (Server 2)" tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Sports | Live Cricket",T Sports HD (Server 2)
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="T Sports HD (Server 3)" tvg-logo="https://i.ibb.co.com/G4Ph2sdk/images-1.jpg" group-title="Sports | Live Cricket",T Sports HD (Server 3)
-http://103.16.24.4:8083/19.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 1)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 1)
-http://103.16.24.4:8083/4.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 2)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 2)
-http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
-
 #EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 3)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 3)
 https://live.msnetworks.net/ptv-sports/master.m3u8 
-#EXTINF:-1 tvg-id="" tvg-name="PTV Sports HD (Server 3)" tvg-logo="https://i.ibb.co.com/mVdDsYXf/images-3.jpg" group-title="Sports | Live Cricket",PTV Sports HD (Server 4)
-https://flussonic.defineatoz.com/PTV/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="A Sports (Server 3)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",A Sports 
 https://live.msnetworks.net/a-sports/master.m3u8
@@ -88,35 +71,16 @@ https://live.incableinternet.com/ten-sports/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ten Sports (Server 2)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Ten Sports (Server 2)
 https://live.msnetworks.net/ten-sports/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Unite8 Sports 1 HD" tvg-logo="https://i.ibb.co.com/JWm2chfj/images-1.png" group-title="Sports | Live Cricket",Unite8 Sports 1 HD
-http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-name="DD Sports" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_3.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow Sports HD" tvg-logo="https://i.ibb.co.com/8nm0gMC1/images.jpg" group-title="Sports | Live Cricket",Willow Sports HD
 https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Willow 1" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow 1
-https://tvsen7.aynaott.com/sdnrbyyyysdf/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Willow 2" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow 2
-https://tvsen3.aynaott.com/Sports1/mono.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Willow FHD (DRM)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow FHD (DRM)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd
-
 #EXTINF:-1 tvg-id="" tvg-name="Willow FHD (DRM)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow FHD (DRM)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
-
-#EXTINF:-1 tvg-id="" tvg-name="Willow FHD (DRM)" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow FHD (DRM)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Willow Sports FHD (DRM)" tvg-logo="https://i.ibb.co.com/8nm0gMC1/images.jpg" group-title="Sports | Live Cricket",Willow Sports FHD (DRM)
 #KODIPROP:inputstream=inputstream.adaptive
@@ -125,26 +89,10 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
-#EXTINF:-1 tvg-id="" tvg-name="Willow Cricbuzz (Server 1)" tvg-logo="https://i.ibb.co.com/27F7kMM5/images-1.jpg" group-title="Sports | Live Cricket",Willow Cricbuzz (Server 1)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd
-
-#EXTINF:-1 tvg-id="" tvg-name="Willow Cricbuzz (Server 2)" tvg-logo="https://i.ibb.co.com/27F7kMM5/images-1.jpg" group-title="Sports | Live Cricket",Willow Cricbuzz (Server 2)
+#EXTINF:-1 tvg-id="" tvg-name="Willow Cricbuzz (Server 2)" tvg-logo="https://i.ibb.co.com/27F7kMM5/images-1.jpg" group-title="Sports | Live Cricket",Willow Cricbuzz (Server 1)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-
-
-#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sports 1 HD
-https://flussonic.defineatoz.com/Starsports1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",SandBrix HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket", Tapmad HD Ind Vs Sri Lanka 
-#https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-https://seriealeague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",Tapmad 
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
