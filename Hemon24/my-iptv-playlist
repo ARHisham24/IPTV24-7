@@ -13,21 +13,17 @@
 
 # ==================== SPORTS | LIVE CRICKET ====================
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bR5hhQpP/Fox-Sports-501-HD.jpg" group-title="Sports | Live Cricket",  FOX SPORTS 501 FHD
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bR5hhQpP/Fox-Sports-501-HD.jpg" group-title="Sports | Live Cricket",  FOX SPORTS 501 FHD (DRM)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 
-#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", T Sports  Jadoo Box
-http://s5.sm-monirul.top/@sm_iptv_bd/jadoo/live.php/tspors/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", D3 T20 BD
-https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", D3 T20 BD
-http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Fox 501 HD
 https://sxcce.dpdns.org/live/89860.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Willow HD
-https://tvsen7.aynaott.com/sdnrbyyyysArf34sd/index.m3u8
+
+
+#EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", D3 T20 BD
+http://103.209.196.22:84/feed1001/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sport 1 HD
 https://media.amarnet.net/Star_Sports_1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Star Sport 1 HD
@@ -39,14 +35,21 @@ https://media.amarnet.net/Star_Sports_2_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Sky Sports Cricket" tvg-logo="https://i.postimg.cc/4NyDyTLY/Gemini-Generated-Image-ywt7duywt7duywt7.jpg" group-title="Sports | Live Cricket",Sky Sports Cricket
 #EXTVLCOPT:http-referrer=Mozila
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-id="" tvg-name="Tapmad - South Africa vs Bangladesh" tvg-logo="https://i.ibb.co.com/rWBZhhy/images.png" group-title="Sports | Live Cricket",AUS vs NZ - TAPMAD FHD
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://i.imgur.com/hWo7Ba4.png" group-title="Sports | Live Cricket",Sony Sports Ten 1 HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
-
+#EXTINF:-1 tvg-id="" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://i.imgur.com/hWo7Ba4.png" group-title="Sports | Live Cricket",Sony Sports Ten 1 HD (Mac Server)
+http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 #EXTINF:-1 tvg-id="" tvg-name="Sony Sports Ten 2 HD" tvg-logo="https://i.imgur.com/W96KVqu.png" group-title="Sports | Live Cricket",Sony Sports Ten 2 HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
-
+#EXTINF:-1 tvg-id="" tvg-name="Sony Sports Ten 2 HD" tvg-logo="https://i.imgur.com/W96KVqu.png" group-title="Sports | Live Cricket",Sony Sports Ten 2 HD (Mac Server)
+http://tv.cloudcdn.me:80/live.ts?channelId=290&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/ff/Sony_Sports_Ten_3.png" group-title="Sports | Live Cricket",SONY SPORTS TEN 3
+http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/95/Sony_Sports_Ten_4.png" group-title="Sports | Live Cricket", SONY SPORTS TEN 4
+http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=15301&deviceMac=00:1A:79:0E:F8:A1
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/18/Sony_Sports_Ten_5.png" group-title="Sports | Live Cricket",SONY SPORTS TEN 5
+http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=15301&deviceMac=00:1A:79:0E:F8:A1
 #EXTINF:-1 tvg-id="" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://i.ibb.co.com/RkWbSbXZ/images-1.jpg" group-title="Sports | Live Cricket",Sony Sports Ten 5 HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 
@@ -192,6 +195,8 @@ https://ott-edge-mtdc.nettv.com.np/npl/live_match3/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTTFLSrD/sportsman-channel-us.png" group-title="Sports | Live Cricket",SPORTSMAN CHANNEL
+http://smarterplayerstalkerlg.it.com:8080/evangbrz/Nsbaiwj/118293.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Siyatha TV" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket",Siyatha TV
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
@@ -538,6 +543,14 @@ https://otte-netskrt.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/vkpoljjpkj/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name=" " tvg-logo="https://i.postimg.cc/CxgPRbnP/ezgif-89cd7becd405da3b.png" group-title="Sports | Football & Live Events",FUBO SPORTS NETWORK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Fubo Sports US (Server 1)" tvg-logo="https://i.ibb.co.com/234BcYyC/images-2.jpg" group-title="Sports | Football & Live Events",Fubo Sports US (Server 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
