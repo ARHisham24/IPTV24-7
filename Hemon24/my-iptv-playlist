@@ -12,6 +12,12 @@
 #EXTM3U
 
 # ==================== SPORTS | LIVE CRICKET ====================
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bR5hhQpP/Fox-Sports-501-HD.jpg" group-title="Sports | Live Cricket",  FOX SPORTS 501 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
+
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", T Sports  Jadoo Box
 http://s5.sm-monirul.top/@sm_iptv_bd/jadoo/live.php/tspors/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SandBrix HD" tvg-logo="https://i.ibb.co.com/23MR9Jqj/images.png" group-title="Sports | Live Cricket", D3 T20 BD
